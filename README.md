@@ -94,15 +94,13 @@ http://127.0.0.1:8000/api/booking/tables/{bookingId}
 
 ## 🔗 Connect With Me  
 
-- [LinkedIn](https://www.linkedin.com/in/jillanisofttech/)  
-- [Upwork](https://www.upwork.com/freelancers/~0146d8e0947a992eee)  
-- [Email](mailto:m.g.jillani123@gmail.com)  
-- [Kaggle](https://www.kaggle.com/jillanisofttech)  
-- [GitHub](https://github.com/MGJillaniMughal)  
-- [Medium](https://jillanisofttech.medium.com/)  
+- [LinkedIn](https://www.linkedin.com/in/omar-francisco-arellano-ganem/)  
+- [Email](mailto:supax82@gmail.com)  
+- [GitHub](https://github.com/peak-omar/)  
+
 
 ---
 
 ## 📜 Copyright  
 
-© 2025 **Jillani SofTech**. All rights reserved.  
+© 2025 **Omar Francisco**. All rights reserved.  
